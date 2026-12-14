@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A little world made for Alina" />
+  <title>For Alina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Password Screen -->
+  <div id="password-screen" class="password-screen" aria-live="polite">
+    <div class="password-card">
+      <div class="password-ornament" aria-hidden="true">
+        <svg viewBox="0 0 60 60" width="48" height="48">
+          <path fill="#c45c6a" d="M30 8c-2 6-8 10-12 14-4 4-6 10-4 14 2 4 8 6 12 4 2-1 4-3 4-6 0 3 2 5 4 6 4 2 10 0 12-4 2-4 0-10-4-14-4-4-10-8-12-14z"/>
+        </svg>
+      </div>
+      <h1 class="password-title">For Alina</h1>
+      <p class="password-subtitle">Enter the day a beautiful soul was born</p>
+      <form id="password-form" class="password-form" autocomplete="off">
+        <input
+          type="password"
+          id="password-input"
+          class="password-input"
+          placeholder="••••"
+          maxlength="8"
+          inputmode="numeric"
+          aria-label="Password"
+          required
+        />
+        <button type="submit" class="password-btn">Enter</button>
+      </form>
+      <p id="password-error" class="password-error" hidden>Ohhh, you forgot Hassan’s lucky number?</p>
+    </div>
+  </div>
+
+  <!-- Main Experience -->
+  <div id="app" class="app" hidden>
+    <!-- Floating particles -->
+    <div class="particles" aria-hidden="true" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" aria-label="Chapters">
+      <button class="nav-home" id="nav-home" aria-label="Home">⌂</button>
+      <div class="nav-dots" id="nav-dots"></div>
+    </nav>
+
+    <!-- Chapters container -->
+    <main id="chapters" class="chapters">
+
+      <!-- Chapter 0: Welcome / Home -->
+      <section class="chapter active" data-chapter="0" id="chapter-0">
+        <div class="chapter-inner center">
+          <div class="hero">
+            <div class="hero-rose" aria-hidden="true">
+              <svg class="rose-svg" viewBox="0 0 120 140" width="100" height="116">
+                <defs>
+                  <linearGradient id="petalGrad0" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#e8a0a8"/>
+                    <stop offset="50%" stop-color="#c45c6a"/>
+                    <stop offset="100%" stop-color="#8b3a44"/>
+                  </linearGradient>
+                </defs>
+                <path fill="#3d6b4f" d="M58 95c0 20 2 35 2 40h4c0-5 2-20 2-40-2-2-6-2-8 0z"/>
+                <path fill="#4a7c59" d="M52 100c-8 4-14 2-16-2 6-2 12 0 16 2zm20 0c8 4 14 2 16-2-6-2-12 0-16 2z"/>
+                <ellipse cx="60" cy="55" rx="28" ry="32" fill="url(#petalGrad0)" opacity="0.9"/>
+                <ellipse cx="48" cy="48" rx="18" ry="22" fill="#d47884" opacity="0.85"/>
+                <ellipse cx="72" cy="50" rx="16" ry="20" fill="#b84d5a" opacity="0.9"/>
+                <ellipse cx="60" cy="42" rx="14" ry="16" fill="#e8a0a8"/>
+                <ellipse cx="55" cy="38" rx="8" ry="10" fill="#f0c4c8"/>
+                <circle cx="60" cy="50" r="6" fill="#8b3a44"/>
+              </svg>
+            </div>
+            <h1 class="hero-title">Alina</h1>
+            <p class="hero-tagline">A little world made only for you</p>
+            <p class="hero-from">From Hassan</p>
+            <button class="btn primary" data-goto="1">Begin →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 1: The Day a Beautiful Soul Was Born -->
+      <section class="chapter" data-chapter="1" id="chapter-1">
+        <div class="chapter-inner">
+          <header class="chapter-header">
+            <span class="chapter-label">Chapter One</span>
+            <h2 class="chapter-title">The Day a Beautiful Soul Was Born</h2>
+          </header>
+
+          <div class="story-card">
+            <div class="glow-date">
+              <span class="date-day">8</span>
+              <span class="date-month">July 2007</span>
+              <span class="date-time">11:30 PM</span>
+            </div>
+
+            <div class="story-text">
+              <p>On 8 July 2007 exactly 11:30 PM a beautiful soul opened eyes in this world where her cute little husband was already existing. Sadly, he could not come to hospital to meet her, but one promise he would do: that when the same girl as her, with eyes like her, would be born, having a little bit of childish behaviour of her mother and her father, then this father would surely meet her and hold her in his hands.</p>
+            </div>
+
+            <div class="story-roses" aria-hidden="true">
+              <svg class="mini-rose" viewBox="0 0 40 48" width="36" height="43"><use href="#rose-def"/></svg>
+              <svg class="mini-rose" viewBox="0 0 40 48" width="28" height="34"><use href="#rose-def"/></svg>
+              <svg class="mini-rose" viewBox="0 0 40 48" width="32" height="38"><use href="#rose-def"/></svg>
+            </div>
+          </div>
+
+          <div class="soundtrack">
+            <p class="soundtrack-label">Soundtrack</p>
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2gXZp1zDDA5bnPsLwrSMRj?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <div class="chapter-nav">
+            <button class="btn ghost" data-goto="0">← Home</button>
+            <button class="btn primary" data-goto="2">Continue →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 2: A Letter From Hassan -->
+      <section class="chapter" data-chapter="2" id="chapter-2">
+        <div class="chapter-inner">
+          <header class="chapter-header">
+            <span class="chapter-label">Chapter Two</span>
+            <h2 class="chapter-title">A Letter From Hassan</h2>
+          </header>
+
+          <div class="letter-card">
+            <div class="letter-paper">
+              <div class="letter-header-line"></div>
+              <p class="letter-salutation">My love,</p>
+              <div class="letter-body">
+                <p>I hope so it lands well fingers crossed so my love I want to say sorry for last night. I know you are so forgiving and such a beautiful soul, but Linaw I try to become better day by day and I promise the apology is one time, my efforts to change and not repeat same mistake again would be forever . You are my Apricity, my Liebestod.</p>
+              </div>
+              <p class="letter-sign">— Hassan</p>
+            </div>
+          </div>
+
+          <div class="soundtrack">
+            <p class="soundtrack-label">Soundtrack</p>
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/album/29hYmprNyxMkCWXFDg15b7?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <div class="chapter-nav">
+            <button class="btn ghost" data-goto="1">← Back</button>
+            <button class="btn primary continue-ch3" data-goto="3">Continue to chapter three →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 3: Our Little World -->
+      <section class="chapter" data-chapter="3" id="chapter-3">
+        <div class="chapter-inner">
+          <header class="chapter-header">
+            <span class="chapter-label">Chapter Three</span>
+            <h2 class="chapter-title">Our Little World</h2>
+            <p class="chapter-sub">Words that belong only to us</p>
+          </header>
+
+          <div class="words-grid">
+            <article class="word-card">
+              <h3>Apricity</h3>
+              <p>The warmth of the sun in winter.</p>
+            </article>
+            <article class="word-card">
+              <h3>Liebestod</h3>
+              <p>Love that transcends death, a love so profound that even death cannot diminish its meaning.</p>
+            </article>
+            <article class="word-card">
+              <h3>Linawwwww</h3>
+              <p>My special nickname for Alina.</p>
+            </article>
+            <article class="word-card">
+              <h3>21:30</h3>
+              <p>Our symbolic time meaning “I love you.”</p>
+            </article>
+            <article class="word-card">
+              <h3>0807</h3>
+              <p>Her birthday, 8 July.</p>
+            </article>
+          </div>
+
+          <div class="soundtrack">
+            <p class="soundtrack-label">Soundtrack — Alfaaz</p>
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3iQJUZmuyLzE1mnET6rgwY?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <div class="chapter-nav">
+            <button class="btn ghost back-ch2" data-goto="2">← Back to chapter two</button>
+            <button class="btn primary" data-goto="4">Continue →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 4: The Biceps Kitty -->
+      <section class="chapter" data-chapter="4" id="chapter-4">
+        <div class="chapter-inner">
+          <header class="chapter-header">
+            <span class="chapter-label">A Little Joke</span>
+            <h2 class="chapter-title">My Little Bodyguard</h2>
+          </header>
+
+          <div class="bodyguard-card">
+            <div class="bodyguard-visual" aria-hidden="true">
+              <svg viewBox="0 0 280 200" width="260" height="186">
+                <!-- Soft ground -->
+                <ellipse cx="140" cy="175" rx="100" ry="12" fill="#f0e6e0" opacity="0.6"/>
+                <!-- Teddy -->
+                <g transform="translate(40,40)">
+                  <ellipse cx="50" cy="90" rx="32" ry="28" fill="#d4a574"/>
+                  <circle cx="50" cy="50" r="28" fill="#d4a574"/>
+                  <circle cx="32" cy="30" r="12" fill="#c49564"/>
+                  <circle cx="68" cy="30" r="12" fill="#c49564"/>
+                  <circle cx="40" cy="48" r="4" fill="#5c4030"/>
+                  <circle cx="60" cy="48" r="4" fill="#5c4030"/>
+                  <ellipse cx="50" cy="58" rx="6" ry="4" fill="#a67c52"/>
+                  <path d="M44 64 Q50 70 56 64" stroke="#5c4030" stroke-width="1.5" fill="none"/>
+                  <ellipse cx="28" cy="75" rx="10" ry="14" fill="#d4a574"/>
+                  <ellipse cx="72" cy="75" rx="10" ry="14" fill="#d4a574"/>
+                </g>
+                <!-- Strong cute kitty -->
+                <g transform="translate(140,30)">
+                  <ellipse cx="50" cy="100" rx="36" ry="32" fill="#f5d0c5"/>
+                  <circle cx="50" cy="55" r="32" fill="#f5d0c5"/>
+                  <!-- Ears -->
+                  <path d="M25 35 L20 10 L40 30 Z" fill="#f5d0c5"/>
+                  <path d="M75 35 L80 10 L60 30 Z" fill="#f5d0c5"/>
+                  <path d="M27 32 L24 16 L36 28 Z" fill="#e8a0a8"/>
+                  <path d="M73 32 L76 16 L64 28 Z" fill="#e8a0a8"/>
+                  <!-- Eyes -->
+                  <ellipse cx="38" cy="52" rx="6" ry="7" fill="#3d2b1f"/>
+                  <ellipse cx="62" cy="52" rx="6" ry="7" fill="#3d2b1f"/>
+                  <circle cx="40" cy="50" r="2" fill="#fff"/>
+                  <circle cx="64" cy="50" r="2" fill="#fff"/>
+                  <!-- Nose & mouth -->
+                  <ellipse cx="50" cy="62" rx="4" ry="3" fill="#e8a0a8"/>
+                  <path d="M50 65 Q44 72 38 68" stroke="#3d2b1f" stroke-width="1.2" fill="none"/>
+                  <path d="M50 65 Q56 72 62 68" stroke="#3d2b1f" stroke-width="1.2" fill="none"/>
+                  <!-- Flexing arms / biceps -->
+                  <ellipse cx="12" cy="95" rx="18" ry="14" fill="#f5d0c5" transform="rotate(-20 12 95)"/>
+                  <ellipse cx="88" cy="95" rx="18" ry="14" fill="#f5d0c5" transform="rotate(20 88 95)"/>
+                  <circle cx="5" cy="88" r="10" fill="#f0c4c8"/>
+                  <circle cx="95" cy="88" r="10" fill="#f0c4c8"/>
+                  <!-- Tiny heart -->
+                  <path d="M50 85c-2-4-8-4-8 0 0 4 8 10 8 10s8-6 8-10c0-4-6-4-8 0z" fill="#c45c6a" opacity="0.7"/>
+                </g>
+              </svg>
+            </div>
+            <p class="bodyguard-text">She jokes that she has big biceps and will protect me.<br/>My little bodyguard — soft, strong, and entirely mine.</p>
+          </div>
+
+          <div class="chapter-nav">
+            <button class="btn ghost" data-goto="3">← Back</button>
+            <button class="btn primary" data-goto="5">Continue →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 5: The Teddy Bear -->
+      <section class="chapter" data-chapter="5" id="chapter-5">
+        <div class="chapter-inner">
+          <header class="chapter-header">
+            <span class="chapter-label">A Soft Gift</span>
+            <h2 class="chapter-title">For the Girl Who Loves Teddy Bears</h2>
+          </header>
+
+          <div class="teddy-section">
+            <div class="teddy-visual" aria-hidden="true">
+              <svg viewBox="0 0 200 220" width="180" height="198">
+                <defs>
+                  <radialGradient id="teddyFur" cx="40%" cy="30%">
+                    <stop offset="0%" stop-color="#e8c9a0"/>
+                    <stop offset="100%" stop-color="#c9a06c"/>
+                  </radialGradient>
+                </defs>
+                <!-- Ears -->
+                <circle cx="55" cy="55" r="28" fill="url(#teddyFur)"/>
+                <circle cx="145" cy="55" r="28" fill="url(#teddyFur)"/>
+                <circle cx="55" cy="55" r="16" fill="#d4a574"/>
+                <circle cx="145" cy="55" r="16" fill="#d4a574"/>
+                <!-- Head -->
+                <circle cx="100" cy="90" r="55" fill="url(#teddyFur)"/>
+                <!-- Body -->
+                <ellipse cx="100" cy="170" rx="48" ry="42" fill="url(#teddyFur)"/>
+                <!-- Arms -->
+                <ellipse cx="48" cy="155" rx="18" ry="28" fill="url(#teddyFur)" transform="rotate(-25 48 155)"/>
+                <ellipse cx="152" cy="155" rx="18" ry="28" fill="url(#teddyFur)" transform="rotate(25 152 155)"/>
+                <!-- Legs -->
+                <ellipse cx="70" cy="200" rx="20" ry="16" fill="url(#teddyFur)"/>
+                <ellipse cx="130" cy="200" rx="20" ry="16" fill="url(#teddyFur)"/>
+                <!-- Face -->
+                <ellipse cx="100" cy="100" rx="22" ry="18" fill="#f0dcc0"/>
+                <circle cx="82" cy="85" r="6" fill="#4a3520"/>
+                <circle cx="118" cy="85" r="6" fill="#4a3520"/>
+                <circle cx="84" cy="83" r="2" fill="#fff"/>
+                <circle cx="120" cy="83" r="2" fill="#fff"/>
+                <ellipse cx="100" cy="100" rx="8" ry="6" fill="#c9a06c"/>
+                <path d="M92 110 Q100 118 108 110" stroke="#4a3520" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <!-- Bow -->
+                <path d="M100 45c-8-6-18-2-18 6 0 4 4 6 8 6h20c4 0 8-2 8-6 0-8-10-12-18-6z" fill="#c45c6a"/>
+                <circle cx="100" cy="50" r="5" fill="#8b3a44"/>
+              </svg>
+            </div>
+            <div class="teddy-message">
+              <p>Soft as the quiet moments we share.<br/>A small reminder that you are held, always.</p>
+            </div>
+          </div>
+
+          <div class="chapter-nav">
+            <button class="btn ghost" data-goto="4">← Back</button>
+            <button class="btn primary" data-goto="6">Continue →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 6: The Five Roses -->
+      <section class="chapter" data-chapter="6" id="chapter-6">
+        <div class="chapter-inner">
+          <header class="chapter-header">
+            <span class="chapter-label">The Rose Garden</span>
+            <h2 class="chapter-title">Five Roses</h2>
+            <p class="chapter-sub">One for each letter of your name</p>
+          </header>
+
+          <div class="rose-garden">
+            <div class="rose-item" data-letter="A">
+              <svg class="garden-rose" viewBox="0 0 80 100" width="72" height="90">
+                <defs>
+                  <linearGradient id="r1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#f0b8be"/>
+                    <stop offset="40%" stop-color="#c45c6a"/>
+                    <stop offset="100%" stop-color="#7a2f38"/>
+                  </linearGradient>
+                </defs>
+                <path fill="#3d6b4f" d="M38 68c0 18 1 28 2 32h4c0-4 2-14 2-32-2-1-6-1-8 0z"/>
+                <path fill="#4a7c59" d="M30 72c-10 5-16 2-18-3 8-1 14 1 18 3zm24 0c10 5 16 2 18-3-8-1-14 1-18 3z"/>
+                <path fill="url(#r1)" d="M40 20c-12 0-22 10-22 22 0 14 12 28 22 36 10-8 22-22 22-36 0-12-10-22-22-22z"/>
+                <path fill="#d47884" d="M40 28c-8 0-14 6-14 14 0 10 8 20 14 26 6-6 14-16 14-26 0-8-6-14-14-14z"/>
+                <path fill="#e8a0a8" d="M40 34c-5 0-9 4-9 9 0 7 5 14 9 18 4-4 9-11 9-18 0-5-4-9-9-9z"/>
+                <circle cx="40" cy="42" r="5" fill="#8b3a44"/>
+              </svg>
+              <span class="rose-letter">A</span>
+            </div>
+            <div class="rose-item" data-letter="L">
+              <svg class="garden-rose" viewBox="0 0 80 100" width="72" height="90">
+                <defs>
+                  <linearGradient id="r2" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#f0b8be"/>
+                    <stop offset="40%" stop-color="#b84d5a"/>
+                    <stop offset="100%" stop-color="#6b2830"/>
+                  </linearGradient>
+                </defs>
+                <path fill="#3d6b4f" d="M38 68c0 18 1 28 2 32h4c0-4 2-14 2-32-2-1-6-1-8 0z"/>
+                <path fill="#4a7c59" d="M30 72c-10 5-16 2-18-3 8-1 14 1 18 3zm24 0c10 5 16 2 18-3-8-1-14 1-18 3z"/>
+                <path fill="url(#r2)" d="M40 18c-14 2-24 12-24 24 0 16 14 30 24 38 10-8 24-22 24-38 0-12-10-24-24-24z"/>
+                <path fill="#c45c6a" d="M40 26c-9 0-16 7-16 16 0 12 10 22 16 28 6-6 16-16 16-28 0-9-7-16-16-16z"/>
+                <path fill="#e8a0a8" d="M40 34c-5 0-9 4-9 9 0 7 5 14 9 18 4-4 9-11 9-18 0-5-4-9-9-9z"/>
+                <circle cx="40" cy="42" r="5" fill="#7a2f38"/>
+              </svg>
+              <span class="rose-letter">L</span>
+            </div>
+            <div class="rose-item" data-letter="I">
+              <svg class="garden-rose" viewBox="0 0 80 100" width="72" height="90">
+                <defs>
+                  <linearGradient id="r3" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#f5c4c8"/>
+                    <stop offset="45%" stop-color="#c45c6a"/>
+                    <stop offset="100%" stop-color="#8b3a44"/>
+                  </linearGradient>
+                </defs>
+                <path fill="#3d6b4f" d="M38 68c0 18 1 28 2 32h4c0-4 2-14 2-32-2-1-6-1-8 0z"/>
+                <path fill="#4a7c59" d="M30 72c-10 5-16 2-18-3 8-1 14 1 18 3zm24 0c10 5 16 2 18-3-8-1-14 1-18 3z"/>
+                <path fill="url(#r3)" d="M40 22c-11 0-20 9-20 20 0 13 11 26 20 34 9-8 20-21 20-34 0-11-9-20-20-20z"/>
+                <path fill="#d47884" d="M40 30c-7 0-13 6-13 13 0 9 7 18 13 24 6-6 13-15 13-24 0-7-6-13-13-13z"/>
+                <path fill="#f0c4c8" d="M40 36c-4 0-8 3-8 8 0 6 4 12 8 16 4-4 8-10 8-16 0-5-4-8-8-8z"/>
+                <circle cx="40" cy="44" r="4" fill="#8b3a44"/>
+              </svg>
+              <span class="rose-letter">I</span>
+            </div>
+            <div class="rose-item" data-letter="N">
+              <svg class="garden-rose" viewBox="0 0 80 100" width="72" height="90">
+                <defs>
+                  <linearGradient id="r4" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#e8a0a8"/>
+                    <stop offset="50%" stop-color="#b84d5a"/>
+                    <stop offset="100%" stop-color="#6b2830"/>
+                  </linearGradient>
+                </defs>
+                <path fill="#3d6b4f" d="M38 68c0 18 1 28 2 32h4c0-4 2-14 2-32-2-1-6-1-8 0z"/>
+                <path fill="#4a7c59" d="M30 72c-10 5-16 2-18-3 8-1 14 1 18 3zm24 0c10 5 16 2 18-3-8-1-14 1-18 3z"/>
+                <path fill="url(#r4)" d="M40 16c-13 0-24 11-24 24 0 15 13 30 24 40 11-10 24-25 24-40 0-13-11-24-24-24z"/>
+                <path fill="#c45c6a" d="M40 26c-8 0-15 7-15 15 0 11 9 21 15 28 6-7 15-17 15-28 0-8-7-15-15-15z"/>
+                <path fill="#e8a0a8" d="M40 34c-5 0-9 4-9 9 0 7 5 14 9 18 4-4 9-11 9-18 0-5-4-9-9-9z"/>
+                <circle cx="40" cy="42" r="5" fill="#7a2f38"/>
+              </svg>
+              <span class="rose-letter">N</span>
+            </div>
+            <div class="rose-item" data-letter="A">
+              <svg class="garden-rose" viewBox="0 0 80 100" width="72" height="90">
+                <defs>
+                  <linearGradient id="r5" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#f0b8be"/>
+                    <stop offset="40%" stop-color="#c45c6a"/>
+                    <stop offset="100%" stop-color="#8b3a44"/>
+                  </linearGradient>
+                </defs>
+                <path fill="#3d6b4f" d="M38 68c0 18 1 28 2 32h4c0-4 2-14 2-32-2-1-6-1-8 0z"/>
+                <path fill="#4a7c59" d="M30 72c-10 5-16 2-18-3 8-1 14 1 18 3zm24 0c10 5 16 2 18-3-8-1-14 1-18 3z"/>
+                <path fill="url(#r5)" d="M40 20c-12 0-22 10-22 22 0 14 12 28 22 36 10-8 22-22 22-36 0-12-10-22-22-22z"/>
+                <path fill="#d47884" d="M40 28c-8 0-14 6-14 14 0 10 8 20 14 26 6-6 14-16 14-26 0-8-6-14-14-14z"/>
+                <path fill="#e8a0a8" d="M40 34c-5 0-9 4-9 9 0 7 5 14 9 18 4-4 9-11 9-18 0-5-4-9-9-9z"/>
+                <circle cx="40" cy="42" r="5" fill="#8b3a44"/>
+              </svg>
+              <span class="rose-letter">A</span>
+            </div>
+          </div>
+
+          <p class="rose-caption">Five roses for the five letters that spell the name I hold dearest.</p>
+
+          <div class="chapter-nav">
+            <button class="btn ghost" data-goto="5">← Back</button>
+            <button class="btn primary" data-goto="7">Continue →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 7: Music Collection -->
+      <section class="chapter" data-chapter="7" id="chapter-7">
+        <div class="chapter-inner">
+          <header class="chapter-header">
+            <span class="chapter-label">Our Soundtrack</span>
+            <h2 class="chapter-title">The Music Collection</h2>
+          </header>
+
+          <div class="music-grid">
+            <article class="music-card">
+              <h3>Kinna Sona</h3>
+              <p class="artist">Bhaag Johnny</p>
+              <div class="spotify-wrap small">
+                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2gXZp1zDDA5bnPsLwrSMRj?utm_source=generator&theme=0" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+              </div>
+            </article>
+            <article class="music-card">
+              <h3>Oh Sahib</h3>
+              <p class="artist">Zain Zohaib</p>
+              <div class="spotify-wrap small">
+                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/album/29hYmprNyxMkCWXFDg15b7?utm_source=generator&theme=0" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+              </div>
+            </article>
+            <article class="music-card">
+              <h3>Alfaaz</h3>
+              <p class="artist">Hamza Malik &amp; Zain Zohaib</p>
+              <div class="spotify-wrap small">
+                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3iQJUZmuyLzE1mnET6rgwY?utm_source=generator&theme=0" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+              </div>
+            </article>
+            <article class="music-card">
+              <h3>Lovesong</h3>
+              <p class="artist">Adele</p>
+              <div class="spotify-wrap small">
+                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/5Yh8llWGzOQiBgrkOkj7vr?utm_source=generator&theme=0" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+              </div>
+            </article>
+            <article class="music-card">
+              <h3>Those Eyes</h3>
+              <p class="artist">New West</p>
+              <div class="spotify-wrap small">
+                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/7as8ZjlvQXbNwgZICvFLfk?utm_source=generator&theme=0" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+              </div>
+            </article>
+          </div>
+
+          <div class="chapter-nav">
+            <button class="btn ghost" data-goto="6">← Back</button>
+            <button class="btn primary" data-goto="8">Final letter →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 8: Final Love Letter -->
+      <section class="chapter" data-chapter="8" id="chapter-8">
+        <div class="chapter-inner center">
+          <header class="chapter-header">
+            <span class="chapter-label">The Closing</span>
+            <h2 class="chapter-title">For You, Always</h2>
+          </header>
+
+          <div class="final-letter">
+            <p>My Linawwwww,</p>
+            <p>You are my Apricity — the quiet warmth that finds me even in the coldest days.</p>
+            <p>You are my Liebestod — a love so deep that nothing, not even time, can lessen it.</p>
+            <p>You are my favourite person.</p>
+            <p class="final-sign">This little world was made only for you.<br/>With all that I am,<br/><strong>Hassan</strong></p>
+          </div>
+
+          <div class="chapter-nav final-nav">
+            <button class="btn ghost" data-goto="7">← Back</button>
+            <button class="btn primary" data-goto="0">Return home</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Shared rose symbol for reuse -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="rose-def" viewBox="0 0 40 48">
+      <path fill="#3d6b4f" d="M18 34c0 8 1 12 1 14h2c0-2 1-6 1-14-1-1-3-1-4 0z"/>
+      <path fill="#4a7c59" d="M14 36c-5 2-8 1-9-1 4 0 7 1 9 1zm10 0c5 2 8 1 9-1-4 0-7 1-9 1z"/>
+      <path fill="#c45c6a" d="M20 8c-7 0-12 6-12 12 0 8 7 16 12 20 5-4 12-12 12-20 0-6-5-12-12-12z"/>
+      <path fill="#e8a0a8" d="M20 14c-4 0-7 3-7 7 0 5 4 10 7 13 3-3 7-8 7-13 0-4-3-7-7-7z"/>
+      <circle cx="20" cy="20" r="3" fill="#8b3a44"/>
+    </symbol>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
